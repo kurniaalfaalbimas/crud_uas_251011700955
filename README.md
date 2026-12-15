@@ -1,58 +1,97 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Alfa Train Information
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Aplikasi Informasi Jadwal Kereta Api Berbasis Web**
 
-## About Laravel
+Alfa Train Information merupakan aplikasi berbasis web yang dibuat menggunakan Laravel untuk menampilkan informasi jadwal perjalanan kereta api. Aplikasi ini memiliki halaman publik yang dapat diakses pengguna dan halaman admin untuk mengelola data jadwal kereta.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Teknologi yang Digunakan
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- Laravel 13
+- PHP
+- MySQL
+- Bootstrap 5
+- HTML, CSS, dan JavaScript
+- DataTables
+- DomPDF
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Fitur Aplikasi
 
-## Learning Laravel
+### Halaman Pengguna
+- Menampilkan informasi jadwal kereta api.
+- Menampilkan nama kereta, stasiun keberangkatan, dan stasiun tujuan.
+- Menampilkan waktu keberangkatan dan kedatangan.
+- Tampilan responsif untuk berbagai ukuran perangkat.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### Halaman Admin
+- Login dan logout admin.
+- Dashboard admin.
+- Menambahkan data jadwal kereta.
+- Melihat dan mencari data jadwal.
+- Mengedit data jadwal.
+- Menghapus data jadwal.
+- Mengunggah gambar kereta.
+- Validasi input data.
+- Export data jadwal ke PDF.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Persyaratan Sistem
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+Pastikan perangkat sudah memiliki:
 
-## Agentic Development
+- PHP yang sesuai dengan kebutuhan Laravel 13.
+- Composer.
+- MySQL atau MariaDB.
+- Node.js dan NPM.
+- Laragon atau XAMPP.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## Cara Menjalankan Aplikasi
 
-```bash
-composer require laravel/boost --dev
+1. Clone repository:
+   git clone https://github.com/kurniaalfaalbimas/crud_uas_251011700955.git
 
-php artisan boost:install
-```
+2. Masuk ke folder project:
+   cd crud_uas_251011700955
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+3. Install dependency:
+   composer install
+   npm install
 
-## Contributing
+4. Salin file konfigurasi:
+   copy .env.example .env
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+5. Buat application key:
+   php artisan key:generate
 
-## Code of Conduct
+6. Buat database MySQL dengan nama:
+   db_uas_251011700955
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+7. Sesuaikan konfigurasi database pada file `.env`.
 
-## Security Vulnerabilities
+8. Jalankan migration dan seeder:
+   php artisan migrate --seed
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+9. Buat symbolic link untuk penyimpanan gambar:
+   php artisan storage:link
 
-## License
+10. Jalankan aplikasi:
+   npm run build
+   php artisan serve
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+11. Buka aplikasi melalui browser:
+   http://127.0.0.1:8000
+
+
+## Halaman Admin
+Halaman login admin dapat diakses melalui:
+http://127.0.0.1:8000/admin/login
+
+Gunakan akun admin yang telah disediakan melalui seeder aplikasi.
+
+## Tujuan Pembuatan
+
+Project ini dibuat sebagai bagian dari tugas Ujian Akhir Semester (UAS) mata kuliah Rekayasa Web dengan menerapkan konsep pengembangan aplikasi web menggunakan framework Laravel, pengelolaan database, autentikasi, dan operasi CRUD.
+
+---
+
+Project: Alfa Train Information  
+Framework: Laravel 13  
+Repository: [GitHub - Alfa Train Information](https://github.com/kurniaalfaalbimas/crud_uas_251011700955)
