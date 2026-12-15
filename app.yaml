@@ -1,0 +1,8 @@
+kind: wasmer.io/App.v0
+name: alfa-train-information
+owner: kurniaalfaalbimas
+package: .
+
+capabilities:
+  database:
+    engine: mysql
