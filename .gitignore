@@ -1,0 +1,55 @@
+
+# Laravel framework
+/vendor/
+/node_modules/
+/public/build
+/public/hot
+/public/storage
+
+# Environment and sensitive files
+.env
+.env.*
+!.env.example
+/auth.json
+
+# AI coding agents
+/.claude/
+/.codex/
+/.agents/
+
+# Code editors and IDE
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+/.cursor/
+.phpactor.json
+_ide_helper.php
+
+# PHPUnit and testing cache
+/.phpunit.cache
+.phpunit.result.cache
+
+# Laravel logs and cache
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/*.key
+/storage/pail
+
+# Laravel local files
+Homestead.json
+Homestead.yaml
+
+# Operating system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Composer local configuration
+/vendor
+
+/.mcp.json
+/AGENTS.md
+/CLAUDE.md
