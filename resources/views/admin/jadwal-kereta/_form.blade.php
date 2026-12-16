@@ -9,7 +9,7 @@
         <input class="form-control @error('gambar') is-invalid @enderror" id="gambar" name="gambar" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" @unless (isset($jadwalKereta))required @endunless>
         <div class="form-text">Format JPG, JPEG, PNG, atau WEBP. Ukuran maksimal 2 MB.</div>
         @error('gambar')<div class="invalid-feedback d-block">{{ $message }}</div>@enderror
-        <img id="previewGambar" class="image-preview mt-3 {{ isset($jadwalKereta) ? '' : 'd-none' }}" src="{{ isset($jadwalKereta) ? asset('storage/'.$jadwalKereta->gambar) : '' }}" alt="Preview gambar kereta">
+        <img id="previewGambar" class="image-preview mt-3 {{ isset($jadwalKereta) ? '' : 'd-none' }}" src="{{ isset($jadwalKereta) ? Storage::disk('public')->url($jadwalKereta->gambar) : '' }}" alt="Preview gambar kereta">
     </div>
     <div class="col-md-6">
         <label class="form-label" for="stasiun_awal">Stasiun awal <span class="required-mark">Wajib</span></label>

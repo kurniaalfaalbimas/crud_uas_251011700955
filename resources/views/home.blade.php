@@ -114,7 +114,7 @@
                         <article class="schedule-card h-100">
                             <img
                                 class="schedule-card-photo"
-                                src="{{ asset('storage/'.$schedule->gambar) }}"
+                                src="{{ Storage::disk('public')->url($schedule->gambar) }}"
                                 alt="Kereta {{ $schedule->nama_kereta }}"
                                 loading="lazy"
                             >
