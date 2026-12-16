@@ -17,7 +17,7 @@
                 <tbody>
                     @foreach ($jadwalKereta as $jadwal)
                         <tr>
-                            <td><img class="table-train-image" src="{{ Storage::disk('public')->url($jadwal->gambar) }}" alt="Kereta {{ $jadwal->nama_kereta }}"></td>
+                            <td><img class="table-train-image" src="{{ url('/jadwal-image/'.$jadwal->gambar) }}" alt="Kereta {{ $jadwal->nama_kereta }}"></td>
                             <td class="fw-semibold">{{ $jadwal->nama_kereta }}</td>
                             <td>{{ $jadwal->stasiun_awal }}</td>
                             <td>{{ $jadwal->stasiun_tujuan }}</td>

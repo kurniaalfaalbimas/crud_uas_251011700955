@@ -7,6 +7,7 @@ use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Auth\AdminLoginController;
 use App\Models\JadwalKereta;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function (Request $request) {
@@ -28,6 +29,29 @@ Route::get('/', function (Request $request) {
         'tujuanTerpilih' => $request->query('tujuan'),
     ]);
 })->name('home');
+
+Route::get('/jadwal-image/{path}', function (string $path) {
+    $disk = Storage::disk('public');
+
+    if ($disk->exists($path)) {
+        return $disk->response($path);
+    }
+
+    $legacyImagePrefix = 'jadwal-kereta/';
+    $fileName = basename($path);
+
+    if (str_starts_with($path, $legacyImagePrefix) && $path === $legacyImagePrefix.$fileName) {
+        $legacyImagePath = public_path('images/'.$path);
+
+        if (is_file($legacyImagePath)) {
+            return response()->file($legacyImagePath);
+        }
+
+        return response()->file(public_path('images/kereta-api.jpeg'));
+    }
+
+    abort(404);
+})->where('path', '.*')->name('jadwal-image');
 
 Route::prefix('admin')->name('admin.')->group(function (): void {
     Route::get('/login', [AdminLoginController::class, 'create'])->name('login');

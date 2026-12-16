@@ -6,3 +6,10 @@ package: .
 capabilities:
   database:
     engine: mysql
+
+env:
+  PUBLIC_STORAGE_PATH: /data
+
+volumes:
+  - name: jadwal-images
+    mount: /data
